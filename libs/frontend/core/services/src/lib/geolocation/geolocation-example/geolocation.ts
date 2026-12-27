@@ -1,12 +1,11 @@
-import { } from '@angular/common';
-import { Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
 import { GeolocationService } from '../geolocation.service';
 
 @Component({
   selector: 'lib-geolocation',
-  imports: [],
-  templateUrl: './geolocation.component.html',
-  styleUrl: './geolocation.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  templateUrl: './geolocation.html',
+  styleUrl: './geolocation.scss',
 })
 // According: https://www.notion.so/jclmaq5510/Geolocation-b6e2c6030c4a4a06a674a2cbac8d1d76?pvs=4
 

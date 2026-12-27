@@ -3,7 +3,7 @@ export default {
   preset: '../../../../../jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
   coverageDirectory:
-    '../../../../../coverage/libs/frontend/shared/utils/date-utilities',
+    '../../../../../coverage/libs/frontend/shared-misc/utils/date-utilities',
   transform: {
     '^.+\\.(ts|mjs|js|html)$': [
       'jest-preset-angular',

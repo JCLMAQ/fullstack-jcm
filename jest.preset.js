@@ -1,3 +1,1 @@
-const nxPreset = require('@nx/jest/preset').default;
-
-module.exports = { ...nxPreset };
+export { nxPreset as default } from '@nx/jest/preset';

@@ -72,7 +72,7 @@
       @if (appStore.user()) {
         <button mat-icon-button [mat-menu-trigger-for]="profileMenu">
         <lib-user-avatar
-            [photoUrl]="appStore.user()?.photoUrl"
+            [photoUrl]="appStore.user()?.photoUrl ?? null"
             alt="User profile picture"
             cssClass="w-[40px] h-[40px] rounded-full"
           />

@@ -4,7 +4,6 @@ import { Router } from '@angular/router';
 import { IAM_AUTH_TOKEN } from '@fe/tokens';
 import {
   patchState,
-  SignalStoreFeature,
   signalStoreFeature,
   withMethods,
   withProps,
@@ -13,7 +12,7 @@ import {
 import { initialAppSlice } from '../../app-store/app.slice';
 
 /* tslint:disable:object-literal-type */
-export function withAppAuthFeatures(): SignalStoreFeature {
+export function withAppAuthFeatures() {
   return signalStoreFeature(
     withState(initialAppSlice),
     withProps(() => ({

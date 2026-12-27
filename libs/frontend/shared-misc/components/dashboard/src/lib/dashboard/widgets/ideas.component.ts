@@ -1,8 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 
 @Component({
-  selector: 'app-ideas',
+  selector: 'lib-ideas',
   imports: [MatButtonModule],
   template: `
     <h4 class="text-lg mb-2">How videos get discovered</h4>
@@ -14,6 +14,7 @@ import { MatButtonModule } from '@angular/material/button';
 
     <button mat-raised-button class="mt-16">Start now</button>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: `
     :host {
       font-size: 0.9rem;

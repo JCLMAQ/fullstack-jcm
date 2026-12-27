@@ -6,7 +6,7 @@
         aria-label="Modifier votre profil"
       >
         <lib-user-avatar
-          [photoUrl]="appStore.user()?.photoUrl"
+          [photoUrl]="appStore.user()?.photoUrl ?? null"
           [cssClass]="avatarClasses()"
           alt="User profile picture"
         />

@@ -1,4 +1,4 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 
 import { Injectable } from '@angular/core';
 import { Subject } from 'rxjs';
@@ -19,6 +19,7 @@ export class ToastService {
       <div class="toast">{{ message }}</div>
     }
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: `
     /* taken from: https://www.w3schools.com/howto/howto_js_snackbar.asp */
     .toast {

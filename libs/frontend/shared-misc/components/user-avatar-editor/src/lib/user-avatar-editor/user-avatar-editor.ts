@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
@@ -28,6 +28,7 @@ import { UserAvatar } from '@fe/user-avatar';
     FormsModule
   ],
   templateUrl: './user-avatar-editor.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './user-avatar-editor.scss',
 })
 export class UserAvatarEditor {

@@ -1,9 +1,9 @@
-import { Component, ElementRef, viewChild } from '@angular/core';
+import { Component, ElementRef, viewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import Chart from 'chart.js/auto';
 
 @Component({
-  selector: 'app-traffic-sources',
+  selector: 'lib-traffic-sources',
   imports: [MatButtonModule],
   template: `
     <div class="h-[calc(100%-100px)] w-full">
@@ -12,6 +12,7 @@ import Chart from 'chart.js/auto';
 
     <button mat-raised-button class="mt-4">See more</button>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export class TrafficSourcesComponent {

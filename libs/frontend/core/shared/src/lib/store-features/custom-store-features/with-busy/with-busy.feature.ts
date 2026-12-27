@@ -1,5 +1,6 @@
 import {
   signalStoreFeature,
+  EmptyFeatureResult,
   SignalStoreFeature,
   withComputed,
   withState,
@@ -8,17 +9,13 @@ import { BusySlice, initialBusySlice } from './with-busy.slice';
 import { computed, Signal } from '@angular/core';
 
 export function withBusy(): SignalStoreFeature<
-  {
-    state: {};
-    props: {};
-    methods: {};
-  },
+  EmptyFeatureResult,
   {
     state: BusySlice;
     props: {
       isIdle: Signal<boolean>;
     };
-    methods: {};
+    methods: EmptyFeatureResult['methods'];
   }
 >;
 export function withBusy(): SignalStoreFeature {

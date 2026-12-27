@@ -1,4 +1,4 @@
-import { Component, computed, inject, input } from '@angular/core';
+import { Component, computed, inject, input, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { AppStore } from '@fe/stores';
 import { UserAvatar } from '@fe/user-avatar';
@@ -10,6 +10,7 @@ import { UserAvatarEditor } from '@fe/user-avatar-editor';
     UserAvatar
   ],
   templateUrl: './sidenav-header.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './sidenav-header.scss',
 })
 export class SidenavHeader {

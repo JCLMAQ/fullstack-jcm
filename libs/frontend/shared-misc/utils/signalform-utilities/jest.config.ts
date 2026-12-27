@@ -3,7 +3,7 @@ export default {
   preset: '../../../../../jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
   coverageDirectory:
-    '../../../../../coverage/libs/frontend/shared/utils/signalform-utilities',
+    '../../../../../coverage/libs/frontend/shared-misc/utils/signalform-utilities',
   transform: {
     '^.+\\.(ts|mjs|js|html)$': [
       'jest-preset-angular',

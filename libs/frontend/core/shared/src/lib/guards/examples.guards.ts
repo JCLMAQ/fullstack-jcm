@@ -1,25 +1,25 @@
 // src/app/guards.ts
 import { inject } from '@angular/core';
 import { CanActivateChildFn, CanActivateFn, CanDeactivateFn, CanMatchFn, Route, UrlSegment } from '@angular/router';
-import { AuthService } from '../services/authbis.service'; // Simulated auth service
+import { IamAuth } from '../iam-auth/iam-auth';
 // import { ProductService } from './product.service';  // Simulated product service
 
 // CanActivate Guard (Checking if user is authenticated)
 export const authGuard: CanActivateFn = () => {
-  const authService = inject(AuthService);
+  const authService = inject(IamAuth);
   return authService.isAuthenticated();
 };
 
 // CanMatch Guard: Checks if the user is authenticated before matching the route
 export const authCanMatchGuard: CanMatchFn = (route: Route, segments: UrlSegment[]) => {
-  const authService = inject(AuthService);
+  const authService = inject(IamAuth);
   return authService.isAuthenticated();  // Only match the route if the user is authenticated
 };
 
 
 // CanActivateChild Guard (Checking if user has admin role)
 export const adminGuard: CanActivateChildFn = () => {
-  const authService = inject(AuthService);
+  const authService = inject(IamAuth);
   return authService.hasAdminRole();
 };
 

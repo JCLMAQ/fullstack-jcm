@@ -1,4 +1,4 @@
-import { Component, inject, input, model } from '@angular/core';
+import { Component, inject, input, model, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatButtonToggleModule } from '@angular/material/button-toggle';
 import { MatIcon } from '@angular/material/icon';
@@ -9,6 +9,7 @@ import { DashboardStore } from '../../stores/dashboard.store';
   selector: 'lib-widget-options',
   imports: [MatButtonToggleModule, MatIcon, MatButtonModule],
   templateUrl: './widget-options.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './widget-options.scss',
 })
 export class WidgetOptions {

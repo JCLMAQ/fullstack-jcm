@@ -1,8 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MatIcon } from '@angular/material/icon';
 
 @Component({
-  selector: 'app-subscribers',
+  selector: 'lib-subscribers',
   imports: [MatIcon],
   template: `
     <div class="flex items-center gap-2 mb-1">
@@ -15,6 +15,7 @@ import { MatIcon } from '@angular/material/icon';
       <span> in the last 28 days </span>
     </div>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export class SubscribersComponent {}

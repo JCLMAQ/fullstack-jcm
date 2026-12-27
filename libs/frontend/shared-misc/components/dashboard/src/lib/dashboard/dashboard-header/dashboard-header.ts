@@ -1,5 +1,5 @@
 import { CdkDrag, CdkDragDrop, CdkDropList } from '@angular/cdk/drag-drop';
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatButtonToggleModule } from '@angular/material/button-toggle';
 import { MatIcon } from '@angular/material/icon';
@@ -19,6 +19,7 @@ import { WidgetsPanel } from '../widget/widgets-panel/widgets-panel';
     MatButtonToggleModule,
   ],
   templateUrl: './dashboard-header.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './dashboard-header.scss',
 })
 export class DashboardHeader {

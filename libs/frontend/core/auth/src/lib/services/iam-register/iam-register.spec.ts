@@ -1,13 +1,17 @@
+import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideHttpClient } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
 
-import { IamRegister } from './iam-register';
+import { IamRegisterService } from './iam-register';
 
-describe('IamRegister', () => {
-  let service: IamRegister;
+describe('IamRegisterService', () => {
+  let service: IamRegisterService;
 
   beforeEach(() => {
-    TestBed.configureTestingModule({});
-    service = TestBed.inject(IamRegister);
+    TestBed.configureTestingModule({
+      providers: [provideHttpClient(), provideHttpClientTesting()],
+    });
+    service = TestBed.inject(IamRegisterService);
   });
 
   it('should be created', () => {

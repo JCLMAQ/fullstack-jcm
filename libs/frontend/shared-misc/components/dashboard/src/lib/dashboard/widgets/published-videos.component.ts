@@ -1,5 +1,5 @@
 import { DatePipe } from '@angular/common';
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { YouTubePlayer } from '@angular/youtube-player';
 
@@ -18,7 +18,7 @@ export type Video = {
 };
 
 @Component({
-  selector: 'app-published-videos',
+  selector: 'lib-published-videos',
   imports: [YouTubePlayer, DatePipe, MatButtonModule],
   template: `
     @for (video of videos(); track video.id) {
@@ -34,6 +34,7 @@ export type Video = {
           <div class="cursor-pointer">
             <img
               class="min-w-[100px] h-[50px] rounded-2xl object-cover"
+              alt=""
               [src]="video.snippet.thumbnails.standard.url"
             />
           </div>
@@ -47,6 +48,7 @@ export type Video = {
       </div>
     }
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: `
     :host {
       display: block;

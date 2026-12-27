@@ -1,6 +1,6 @@
 import { CdkDrag, CdkDragPlaceholder } from '@angular/cdk/drag-drop';
 import { NgComponentOutlet } from '@angular/common';
-import { Component, computed, inject, input, signal } from '@angular/core';
+import { Component, computed, inject, input, signal, ChangeDetectionStrategy } from '@angular/core';
 import { WidgetDashboard } from '../models/dashboard';
 import { DashboardStore } from '../stores/dashboard.store';
 import { WidgetHeader } from './widget-header/widget-header';
@@ -17,6 +17,7 @@ import { WidgetOptions } from './widget-options/widget-options';
   ],
   templateUrl: './widget.html',
   styleUrl: './widget.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   host: {
     '[style.grid-area]': 'gridArea()',
     class: 'block rounded-2xl',

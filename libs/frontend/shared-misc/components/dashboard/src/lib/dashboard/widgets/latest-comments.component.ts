@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatDivider } from '@angular/material/divider';
 import { MatIcon } from '@angular/material/icon';
@@ -10,7 +10,7 @@ export type Comment = {
 };
 
 @Component({
-  selector: 'app-latest-comments',
+  selector: 'lib-latest-comments',
   imports: [MatButtonModule, MatListModule, MatIcon, MatDivider],
   template: `
     <p>Channel comments I haven't responded to</p>
@@ -32,6 +32,7 @@ export type Comment = {
 
     <button mat-raised-button class="mt-4">Go to comments</button>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export default class LatestCommentsComponent {

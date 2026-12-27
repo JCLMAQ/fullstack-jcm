@@ -2,7 +2,7 @@ export default {
   displayName: 'material',
   preset: '../../../../jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
-  coverageDirectory: '../../../../coverage/libs/frontend/shared/material',
+  coverageDirectory: '../../../../coverage/libs/frontend/shared-misc/material',
   transform: {
     '^.+\\.(ts|mjs|js|html)$': [
       'jest-preset-angular',

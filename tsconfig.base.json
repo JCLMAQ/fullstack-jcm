@@ -2,6 +2,8 @@
   "compileOnSave": false,
   "compilerOptions": {
     "rootDir": ".",
+    "ignoreDeprecations": "6.0",
+    "strict": false,
     "sourceMap": true,
     "declaration": false,
     "moduleResolution": "node",
@@ -42,14 +44,18 @@
       "@fe/dashboard": [
         "libs/frontend/shared-misc/components/dashboard/src/index.ts"
       ],
-      "@fe/file-mgt": ["libs/frontend/shared-misc/components/file-mgt/src/index.ts"],
+      "@fe/file-mgt": [
+        "libs/frontend/shared-misc/components/file-mgt/src/index.ts"
+      ],
       "@fe/image-mgt": [
         "libs/frontend/shared-misc/components/image-mgt/src/index.ts"
       ],
       "@fe/loading-container": [
         "libs/frontend/shared-misc/components/loading-container/src/index.ts"
       ],
-      "@fe/messages": ["libs/frontend/shared-misc/components/messages/src/index.ts"],
+      "@fe/messages": [
+        "libs/frontend/shared-misc/components/messages/src/index.ts"
+      ],
       "@fe/material": ["libs/frontend/shared-misc/material/src/index.ts"],
       "@fe/date-utilities": [
         "libs/frontend/shared-misc/utils/date-utilities/src/index.ts"
@@ -65,7 +71,10 @@
         "libs/frontend/shared-misc/components/user-avatar-editor/src/index.ts"
       ],
       "@fe/shared": ["libs/frontend/core/shared/src/index.ts"]
-    }
+    },
+    "noUncheckedSideEffectImports": false,
+    "types": ["*"],
+    "esModuleInterop": false
   },
   "exclude": ["node_modules", "tmp"]
 }

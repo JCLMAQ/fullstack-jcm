@@ -1,10 +1,11 @@
-import { Component, inject, input } from '@angular/core';
+import { Component, inject, input, ChangeDetectionStrategy } from '@angular/core';
 import { ApiConfig } from '@fe/services';
 
 @Component({
   selector: 'lib-user-avatar',
   imports: [],
   templateUrl: './user-avatar.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './user-avatar.scss',
 })
 export class UserAvatar {

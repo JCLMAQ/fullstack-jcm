@@ -3,6 +3,7 @@ import {
   PartialStateUpdater,
   patchState,
   Prettify,
+  EmptyFeatureResult,
   SignalStoreFeature,
   signalStoreFeature,
   type,
@@ -24,12 +25,12 @@ export function withService<T, S extends object>(
 ): SignalStoreFeature<
   {
     state: S & BusySlice;
-    props: {};
-    methods: {};
+    props: EmptyFeatureResult['props'];
+    methods: EmptyFeatureResult['methods'];
   },
   {
-    state: {};
-    props: {};
+    state: EmptyFeatureResult['state'];
+    props: EmptyFeatureResult['props'];
     methods: {
       _load: () => void;
     };

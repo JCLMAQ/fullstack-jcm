@@ -1,3 +1,4 @@
+import { DashboardStore } from '../stores/dashboard.store';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { DashboardHeader } from './dashboard-header';
 
@@ -7,6 +8,7 @@ describe('DashboardHeader', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
+      providers: [DashboardStore],
       imports: [DashboardHeader],
     }).compileComponents();
 

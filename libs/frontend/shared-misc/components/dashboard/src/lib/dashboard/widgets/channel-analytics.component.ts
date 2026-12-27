@@ -4,6 +4,7 @@ import {
   ElementRef,
   signal,
   viewChild,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { LoadingContainer } from '@fe/loading-container';
@@ -26,6 +27,7 @@ import Chart from 'chart.js/auto';
 
     <button mat-raised-button class="mt-4">Go to channel analytics</button>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: ``,
 })
 export default class ChannelAnalyticsComponent {

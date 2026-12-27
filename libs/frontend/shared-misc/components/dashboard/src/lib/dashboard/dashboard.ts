@@ -1,5 +1,5 @@
 import { CdkDragDrop, CdkDropList, CdkDropListGroup } from '@angular/cdk/drag-drop';
-import { Component, ElementRef, inject, OnDestroy, OnInit, viewChild } from '@angular/core';
+import { Component, ElementRef, inject, OnDestroy, OnInit, viewChild, ChangeDetectionStrategy } from '@angular/core';
 import { AppStore } from '@fe/stores';
 import { ResponsiveService } from '@fe/tokens';
 import { wrapGrid } from 'animate-css-grid';
@@ -17,6 +17,7 @@ import { Widget } from './widget/widget';
     CdkDropListGroup
   ],
   templateUrl: './dashboard.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './dashboard.scss',
 })
 export class Dashboard implements OnInit, OnDestroy {

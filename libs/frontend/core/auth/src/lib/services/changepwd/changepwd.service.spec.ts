@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { ChangepwdService } from './changepwd.service';
+import { ChangePwdService } from './changepwd.service';
 
-describe('ChangepwdService', () => {
-  let service: ChangepwdService;
+describe('ChangePwdService', () => {
+  let service: ChangePwdService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(ChangepwdService);
+    service = TestBed.inject(ChangePwdService);
   });
 
   it('should be created', () => {

@@ -1,4 +1,4 @@
-import { Component, inject, input, model } from '@angular/core';
+import { Component, inject, input, model, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
 import { WidgetDashboard } from '../../models/dashboard';
@@ -8,6 +8,7 @@ import { DashboardStore } from '../../stores/dashboard.store';
   selector: 'lib-widget-header',
   imports: [MatIcon, MatButtonModule],
   templateUrl: './widget-header.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './widget-header.scss',
 })
 export class WidgetHeader {
